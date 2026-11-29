@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:39:16.450Z",
+  "generatedAt": "2026-11-29T11:51:13.552Z",
   "profile": {
     "login": "DarkichJs",
     "name": "Anton",
@@ -9,50 +9,6 @@
     "publicRepos": 8
   },
   "weeks": [
-    [
-      {
-        "date": "2025-11-23",
-        "count": 0,
-        "level": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-11-24",
-        "count": 0,
-        "level": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-11-25",
-        "count": 0,
-        "level": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-11-26",
-        "count": 0,
-        "level": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-11-27",
-        "count": 0,
-        "level": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-11-28",
-        "count": 0,
-        "level": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-11-29",
-        "count": 0,
-        "level": 0,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-11-30",
@@ -2336,33 +2292,40 @@
       },
       {
         "date": "2026-11-28",
-        "count": 5,
+        "count": 17,
         "level": 1,
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-11-29",
+        "count": 6,
+        "level": 1,
+        "weekday": 0
       }
     ]
   ],
   "stats": {
-    "total": 2941,
-    "currentStreak": 7,
+    "total": 2959,
+    "currentStreak": 8,
     "currentRange": {
       "start": "2026-11-22",
-      "end": "2026-11-28"
+      "end": "2026-11-29"
     },
     "longestStreak": 125,
     "longestRange": {
       "start": "2026-07-14",
       "end": "2026-11-15"
     },
-    "activeDays": 201,
-    "totalDays": 371,
+    "activeDays": 202,
+    "totalDays": 365,
     "bestDay": {
       "date": "2026-11-07",
       "count": 88
     },
     "avgPerActiveDay": 14.6,
     "weekly": [
-      0,
       13,
       0,
       0,
@@ -2414,7 +2377,8 @@
       238,
       242,
       46,
-      211
+      223,
+      6
     ]
   }
 }
