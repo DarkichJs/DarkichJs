@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:51:13.552Z",
+  "generatedAt": "2026-11-30T13:28:41.767Z",
   "profile": {
     "login": "DarkichJs",
     "name": "Anton",
@@ -2300,31 +2300,37 @@
     [
       {
         "date": "2026-11-29",
-        "count": 6,
-        "level": 1,
+        "count": 21,
+        "level": 2,
         "weekday": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 11,
+        "level": 1,
+        "weekday": 1
       }
     ]
   ],
   "stats": {
-    "total": 2959,
-    "currentStreak": 8,
+    "total": 2985,
+    "currentStreak": 9,
     "currentRange": {
       "start": "2026-11-22",
-      "end": "2026-11-29"
+      "end": "2026-11-30"
     },
     "longestStreak": 125,
     "longestRange": {
       "start": "2026-07-14",
       "end": "2026-11-15"
     },
-    "activeDays": 202,
-    "totalDays": 365,
+    "activeDays": 203,
+    "totalDays": 366,
     "bestDay": {
       "date": "2026-11-07",
       "count": 88
     },
-    "avgPerActiveDay": 14.6,
+    "avgPerActiveDay": 14.7,
     "weekly": [
       13,
       0,
@@ -2378,7 +2384,7 @@
       242,
       46,
       223,
-      6
+      32
     ]
   }
 }
