@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:01:44.334Z",
+  "generatedAt": "2026-12-13T17:30:34.334Z",
   "profile": {
     "login": "DarkichJs",
     "name": "Anton",
@@ -9,50 +9,6 @@
     "publicRepos": 8
   },
   "weeks": [
-    [
-      {
-        "date": "2025-12-07",
-        "count": 0,
-        "level": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 0,
-        "level": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-09",
-        "count": 0,
-        "level": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "level": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "level": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-12",
-        "count": 0,
-        "level": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "level": 0,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-12-14",
@@ -2340,29 +2296,36 @@
         "level": 1,
         "weekday": 6
       }
+    ],
+    [
+      {
+        "date": "2026-12-13",
+        "count": 14,
+        "level": 1,
+        "weekday": 0
+      }
     ]
   ],
   "stats": {
-    "total": 3049,
-    "currentStreak": 3,
+    "total": 3063,
+    "currentStreak": 4,
     "currentRange": {
       "start": "2026-12-10",
-      "end": "2026-12-12"
+      "end": "2026-12-13"
     },
     "longestStreak": 125,
     "longestRange": {
       "start": "2026-07-14",
       "end": "2026-11-15"
     },
-    "activeDays": 210,
-    "totalDays": 371,
+    "activeDays": 211,
+    "totalDays": 365,
     "bestDay": {
       "date": "2026-11-07",
       "count": 88
     },
     "avgPerActiveDay": 14.5,
     "weekly": [
-      0,
       0,
       0,
       0,
@@ -2414,7 +2377,8 @@
       46,
       223,
       56,
-      53
+      53,
+      14
     ]
   }
 }
