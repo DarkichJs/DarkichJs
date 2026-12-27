@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:50:17.002Z",
+  "generatedAt": "2026-12-27T10:10:02.506Z",
   "profile": {
     "login": "DarkichJs",
     "name": "Anton",
@@ -9,50 +9,6 @@
     "publicRepos": 8
   },
   "weeks": [
-    [
-      {
-        "date": "2025-12-21",
-        "count": 0,
-        "level": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0,
-        "level": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0,
-        "level": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0,
-        "level": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0,
-        "level": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0,
-        "level": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0,
-        "level": 0,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -2336,33 +2292,40 @@
       },
       {
         "date": "2026-12-26",
-        "count": 0,
-        "level": 0,
+        "count": 22,
+        "level": 2,
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
+        "count": 3,
+        "level": 1,
+        "weekday": 0
       }
     ]
   ],
   "stats": {
-    "total": 3213,
-    "currentStreak": 16,
+    "total": 3238,
+    "currentStreak": 18,
     "currentRange": {
       "start": "2026-12-10",
-      "end": "2026-12-25"
+      "end": "2026-12-27"
     },
     "longestStreak": 125,
     "longestRange": {
       "start": "2026-07-14",
       "end": "2026-11-15"
     },
-    "activeDays": 223,
-    "totalDays": 371,
+    "activeDays": 225,
+    "totalDays": 365,
     "bestDay": {
       "date": "2026-11-07",
       "count": 88
     },
     "avgPerActiveDay": 14.4,
     "weekly": [
-      0,
       0,
       5,
       1,
@@ -2414,7 +2377,8 @@
       56,
       53,
       63,
-      101
+      123,
+      3
     ]
   }
 }
